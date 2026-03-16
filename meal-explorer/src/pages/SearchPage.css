@@ -1,0 +1,130 @@
+.search-page {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.search-hero {
+  text-align: center;
+  padding: 3rem 0 2rem;
+}
+
+.search-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: #f0f0f0;
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+}
+
+.accent { color: #ffc850; }
+
+.search-hero p {
+  color: #888;
+  font-size: 1.05rem;
+  margin: 0 0 1.8rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.85rem 1.2rem;
+  background: #161616;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+  color: #f0f0f0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #ffc850;
+}
+
+.search-input::placeholder { color: #555; }
+
+.search-btn {
+  padding: 0.85rem 1.8rem;
+  background: #ffc850;
+  color: #0a0a0a;
+  border: none;
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.search-btn:hover { background: #ffd97a; }
+.search-btn:active { transform: scale(0.97); }
+
+.letter-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+  margin: 1.5rem 0 2rem;
+}
+
+.letter-btn {
+  width: 36px;
+  height: 36px;
+  background: #161616;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 6px;
+  color: #888;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.letter-btn:hover {
+  background: rgba(255,200,80,0.12);
+  border-color: #ffc850;
+  color: #ffc850;
+}
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.4rem;
+}
+
+.state-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+  color: #666;
+  gap: 1rem;
+}
+
+.state-icon {
+  font-size: 3rem;
+  opacity: 0.5;
+}
+
+.error-state { color: #ff4d6d; }
+
+.spinner {
+  width: 44px;
+  height: 44px;
+  border: 3px solid rgba(255,200,80,0.15);
+  border-top-color: #ffc850;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

@@ -1,0 +1,207 @@
+.details-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.back-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #aaa;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover { border-color: #ffc850; color: #ffc850; }
+
+.details-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 3rem;
+}
+
+.details-img-wrap {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+
+.details-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.details-tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 0.3rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.category-tag { background: rgba(255,200,80,0.15); color: #ffc850; }
+.area-tag { background: rgba(100,200,255,0.1); color: #64c8ff; }
+
+.details-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: #f0f0f0;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.like-btn-large {
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  border: 2px solid rgba(255,77,109,0.3);
+  border-radius: 10px;
+  color: #ccc;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  align-self: flex-start;
+}
+
+.like-btn-large:hover { border-color: #ff4d6d; color: #ff4d6d; background: rgba(255,77,109,0.05); }
+.like-btn-large.liked { border-color: #ff4d6d; color: #ff4d6d; background: rgba(255,77,109,0.08); }
+
+.youtube-link {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: rgba(255,0,0,0.12);
+  border: 1px solid rgba(255,0,0,0.25);
+  color: #ff6b6b;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  align-self: flex-start;
+}
+
+.youtube-link:hover { background: rgba(255,0,0,0.2); }
+
+.details-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.details-section h2 {
+  font-family: 'Playfair Display', serif;
+  color: #ffc850;
+  font-size: 1.4rem;
+  margin: 0 0 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid rgba(255,200,80,0.15);
+}
+
+.ingredients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.ingredient-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #161616;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+}
+
+.ingredient-chip img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.ing-name {
+  display: block;
+  color: #e0e0e0;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.ing-measure {
+  display: block;
+  color: #ffc850;
+  font-size: 0.73rem;
+}
+
+.instructions-text p {
+  color: #b0b0b0;
+  line-height: 1.85;
+  font-size: 0.95rem;
+  white-space: pre-line;
+}
+
+.show-more-btn {
+  margin-top: 0.8rem;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #ffc850;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+}
+
+.show-more-btn:hover { background: rgba(255,200,80,0.08); }
+
+.details-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 1rem;
+  color: #666;
+}
+
+.details-state.error { color: #ff4d6d; }
+
+.details-state span { font-size: 2.5rem; }
+
+.spinner {
+  width: 44px;
+  height: 44px;
+  border: 3px solid rgba(255,200,80,0.15);
+  border-top-color: #ffc850;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 768px) {
+  .details-hero { grid-template-columns: 1fr; gap: 1.5rem; }
+}
